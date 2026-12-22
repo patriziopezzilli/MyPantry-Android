@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="paper_background">#F4EEE2</color>
+    <color name="paper_background_dark">#1B1814</color>
+    <color name="brand_primary">#B23A27</color>
+    <color name="brand_primary_dark">#E0634D</color>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="add_product"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_input_add"
+        android:shortcutShortLabel="@string/shortcut_add_product"
+        android:shortcutLongLabel="@string/shortcut_add_product">
+        <intent
+            android:action="com.mypantry.addproduct"
+            android:targetPackage="com.patriziopezzilli.lamiadispensa"
+            android:targetClass="com.patriziopezzilli.mypantry.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="expiring"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_recent_history"
+        android:shortcutShortLabel="@string/shortcut_expiring"
+        android:shortcutLongLabel="@string/shortcut_expiring">
+        <intent
+            android:action="com.mypantry.expiring"
+            android:targetPackage="com.patriziopezzilli.lamiadispensa"
+            android:targetClass="com.patriziopezzilli.mypantry.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="scan"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:shortcutShortLabel="@string/shortcut_scan"
+        android:shortcutLongLabel="@string/shortcut_scan">
+        <intent
+            android:action="com.mypantry.scan"
+            android:targetPackage="com.patriziopezzilli.lamiadispensa"
+            android:targetClass="com.patriziopezzilli.mypantry.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="receipt"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:shortcutShortLabel="@string/shortcut_receipt"
+        android:shortcutLongLabel="@string/shortcut_receipt">
+        <intent
+            android:action="com.mypantry.receipt"
+            android:targetPackage="com.patriziopezzilli.lamiadispensa"
+            android:targetClass="com.patriziopezzilli.mypantry.MainActivity" />
+    </shortcut>
+</shortcuts>

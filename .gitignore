@@ -1,0 +1,23 @@
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+build/
+**/build/
+*.hprof
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.cxx/
+
+# Local config & secrets
+local.properties
+google-services.json
+*.jks
+*.keystore
+keystore.properties
+
+# macOS
+.DS_Store
+._*

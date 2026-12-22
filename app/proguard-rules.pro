@@ -1,0 +1,4 @@
+-keep class com.patriziopezzilli.mypantry.data.model.** { *; }
+-keep class com.patriziopezzilli.mypantry.core.recipes.** { *; }
+-keep class com.patriziopezzilli.mypantry.widget.** { *; }
+-keepattributes *Annotation*
