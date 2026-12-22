@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Informativa sulla Privacy — La Mia Dispensa / MyPantry</title>
+  <style>
+    :root {
+      --paper: #f4eee2;
+      --card: #fbf8f1;
+      --ink: #26211c;
+      --muted: #6b6258;
+      --tomato: #b23a27;
+      --border: #dfd6c6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 6px 24px rgba(38, 33, 28, 0.06);
+    }
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--tomato);
+      font-weight: 700;
+      margin: 0 0 6px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 28px;
+      line-height: 1.2;
+      margin: 0 0 12px;
+    }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 19px;
+      margin: 26px 0 8px;
+      color: var(--ink);
+    }
+    .meta {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .lang-nav {
+      display: inline-flex;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .lang-nav a {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--tomato);
+      border: 1px solid var(--border);
+      background: var(--paper);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    hr {
+      border: 0;
+      border-top: 2px solid var(--border);
+      margin: 36px 0;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code {
+      background: var(--paper);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.92em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="lang-nav">
+      <a href="#it">Italiano</a>
+      <a href="#en">English</a>
+    </div>
+
+    <section id="it">
+      <p class="eyebrow">La Mia Dispensa — MyPantry (Android)</p>
+      <h1>Informativa sulla Privacy</h1>
+      <p class="meta">
+        <strong>Ultimo aggiornamento:</strong> Dicembre 2026 &nbsp;·&nbsp;
+        <strong>Sviluppatore:</strong> Patrizio Pezzilli &nbsp;·&nbsp;
+        <strong>Pacchetto:</strong> <code>com.patriziopezzilli.lamiadispensa</code>
+      </p>
+      <p>MyPantry rispetta la tua privacy. I tuoi dati di dispensa, prodotti, scadenze e liste della spesa sono salvati localmente sul tuo dispositivo.</p>
+
+      <h2>1. Dati raccolti e sincronizzazione cloud (opzionale)</h2>
+      <ul>
+        <li><strong>Modalità locale</strong>: se usi l'app offline, nessun dato alimentare o lista della spesa lascia il tuo telefono.</li>
+        <li><strong>Sincronizzazione Famiglia (Firebase)</strong>: se crei una dispensa online o ti unisci tramite codice a 6 caratteri, le categorie, i prodotti, le liste della spesa e lo streak familiare vengono archiviati su Google Firebase Firestore con trasmissione crittografata (TLS) per consentire la condivisione tra i tuoi dispositivi e familiari.</li>
+        <li><strong>Classifica Globale (opzionale)</strong>: se decidi volontariamente di partecipare alla classifica globale, vengono pubblicati solo il nome squadra scelto da te e i contatori aggregati di prodotti salvati e sprecati. I nomi dei tuoi prodotti, le liste e il codice dispensa non vengono mai pubblicati. Puoi uscire in qualsiasi momento dalle Impostazioni e i tuoi dati dalla classifica vengono rimossi.</li>
+      </ul>
+
+      <h2>2. Fotocamera e riconoscimento testo (OCR)</h2>
+      <ul>
+        <li>La fotocamera viene utilizzata esclusivamente su tua iniziativa per inquadrare codici a barre, fotografare scontrini o leggere la data di scadenza sulle confezioni.</li>
+        <li>L'elaborazione OCR di scontrini e date avviene <strong>interamente sul dispositivo</strong> tramite ML Kit: le immagini non vengono inviate né salvate su server esterni.</li>
+        <li>Per la ricerca dei prodotti tramite codice a barre viene inviato il solo codice numerico all'API pubblica Open Food Facts per recuperare nome e categoria del prodotto.</li>
+      </ul>
+
+      <h2>3. Statistiche di utilizzo e AI sul dispositivo</h2>
+      <ul>
+        <li>Al primo avvio ti chiediamo il consenso per statistiche anonime di utilizzo (Firebase Analytics). Puoi rifiutare o modificare la scelta in qualsiasi momento dalle <strong>Impostazioni</strong>. Queste statistiche non contengono mai nomi di prodotti o di liste.</li>
+        <li>Le funzioni <strong>"Cosa cucino?"</strong> e <strong>"Menu settimanale"</strong>, ove disponibili sui dispositivi supportati con Google Gemini Nano, vengono eseguite localmente sul telefono senza inviare nomi di ingredienti a server esterni.</li>
+      </ul>
+
+      <h2>4. Eliminazione dei dati e contatti</h2>
+      <p>Puoi uscire dalla sincronizzazione cloud o dalla classifica in qualsiasi momento dalle Impostazioni dell'app oppure disinstallare l'app per rimuovere tutti i dati locali. Per richieste relative alla privacy puoi contattare lo sviluppatore tramite l'indirizzo email indicato nella scheda Play Store.</p>
+    </section>
+
+    <hr>
+
+    <section id="en" lang="en">
+      <p class="eyebrow">MyPantry (Android)</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        <strong>Last updated:</strong> December 2026 &nbsp;·&nbsp;
+        <strong>Developer:</strong> Patrizio Pezzilli &nbsp;·&nbsp;
+        <strong>Package:</strong> <code>com.patriziopezzilli.lamiadispensa</code>
+      </p>
+      <p>MyPantry respects your privacy. Your pantry items, expiration dates, and shopping lists are stored locally on your device.</p>
+
+      <h2>1. Data &amp; Optional Cloud Sync</h2>
+      <ul>
+        <li><strong>Offline mode</strong>: when using the app locally, no pantry products or shopping list names ever leave your phone.</li>
+        <li><strong>Family Sync (Firebase)</strong>: if you enable online sync by creating or joining a pantry via a 6-character code, your pantry items, categories, lists, and streak are stored in Google Firebase Firestore over encrypted connections (TLS) so your family devices stay in sync.</li>
+        <li><strong>Global Leaderboard (optional)</strong>: if you opt in, only your chosen team nickname and aggregate saved/wasted counts are published — never your products, lists, or pantry code. You can opt out at any time in Settings to remove your team.</li>
+      </ul>
+
+      <h2>2. Camera &amp; On-Device OCR</h2>
+      <ul>
+        <li>Camera access is used only when you choose to scan a barcode, receipt, or expiration label.</li>
+        <li>Receipt and expiration-date OCR run <strong>100% on device</strong> using Google ML Kit; photos are never uploaded.</li>
+        <li>Barcode lookups query the Open Food Facts API using only the barcode number.</li>
+      </ul>
+
+      <h2>3. Analytics &amp; On-Device AI</h2>
+      <ul>
+        <li>Anonymous usage analytics (Firebase Analytics) require your explicit opt-in and can be toggled off anytime in <strong>Settings</strong>. Product and list names are never collected.</li>
+        <li>On supported devices with on-device Google Gemini Nano, <strong>"What can I cook?"</strong> and <strong>Weekly Menu</strong> run locally on your phone without sending ingredient names off-device.</li>
+      </ul>
+
+      <h2>4. Data Deletion &amp; Contact</h2>
+      <p>You can leave a shared pantry or the leaderboard anytime in <strong>Settings</strong>, or uninstall the app to delete local data. For privacy requests, contact the developer using the email address listed on the Google Play Store page.</p>
+    </section>
+  </main>
+</body>
+</html>
